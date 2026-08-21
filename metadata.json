@@ -1,0 +1,6 @@
+{
+  "name": "Freedom VPN",
+  "description": "A simple, one-tap VLESS/VMess proxy client.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
